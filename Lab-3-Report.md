@@ -16,6 +16,11 @@ The goal of the lab is to familiarize ourselves with soldering and the basic pri
 
 **Test Equipment:** DC Power Supply (DCPS), Digital Multimeter (DMM), soldering station, solder protoboard, breadboard, and resistors with the following values: 1kΩ, 2.2 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ  
 
+<img alt="Soldering Station" src="https://github.com/user-attachments/assets/02e423c8-42cd-4ed9-a9bf-f6d18909a0e6" />
+
+*Figure 1. Soldering Station*
+
+
 ### Part 1: Series Circuit (Soldered)  
 
 First, we verified all the resistor values using a DMM in resistance mode. Using 3 resistors (R1 = 1 kΩ, R2 = 2.2 kΩ, R3 = 5.1 kΩ) we created a series circuit by soldering the resistors onto a protoboard (Figure 2) following the schematic given in the lab manual (Figure 3). Two wires were soldered to the circuit to connect to the DCPS (Figure 4).  
