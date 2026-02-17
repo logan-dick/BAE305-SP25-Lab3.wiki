@@ -40,6 +40,7 @@ R5 was removed to expose the load terminals. The DMM was placed across the open 
 <img alt="Table1" src="https://github.com/user-attachments/assets/822bb2d7-e5f6-48f5-b18a-9eb35fed65c3" />
 
 *Table 1. Verification of Resistor Values using a DMM*
+
 The equivalent resistance of the series circuit was expected to be 8.3 kOhms and ended up being measured at 8.41 kOhms. 
 
 <img alt="Table2" src="https://github.com/user-attachments/assets/38a999b8-14b6-4288-a2a3-3bc05c0749d8" />
