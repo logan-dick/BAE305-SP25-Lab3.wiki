@@ -36,7 +36,7 @@ R5 was removed to expose the load terminals. The DMM was placed across the open 
 
 ## Results  
 
-  
+
 
   
 
