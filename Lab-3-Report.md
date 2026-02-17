@@ -26,9 +26,30 @@ The goal of the lab is to familiarize ourselves with soldering and the basic pri
 
 First, we verified all the resistor values using a DMM in resistance mode. Using 3 resistors (R1 = 1 kΩ, R2 = 2.2 kΩ, R3 = 5.1 kΩ) we created a series circuit by soldering the resistors onto a protoboard (Figure 2) following the schematic given in the lab manual (Figure 3). Two wires were soldered to the circuit to connect to the DCPS (Figure 4).  
 
+<img alt="BoardBeingSoldered" src="https://github.com/user-attachments/assets/4219dd69-af4e-4c29-8c0d-c19f5de4b75f" />
+
+*Figure 2. Soldering Resistors and Wires to the Protoboard*
+
+<img alt="GivenSeriesSchematicLab3" src="https://github.com/user-attachments/assets/26ad1ce4-191e-400b-ab25-4e47eeeb5bc1" />
+
+*Figure 3. Series Circuit Schematic Given in Lab 3 Manual*
+
+<img alt="SolderedBoard" src="https://github.com/user-attachments/assets/ccda2dbe-f74f-4226-958c-328489788d12" />
+
+*Figure 4. Finished Product of Series Circuit Soldered to the Protoboard*
+
+
 The DCPS was set to 10V DC. The voltage drops across each resistor measured using the DMM in voltage mode. The total circuit current was then measured by placing the DMM in series with the circuit in current mode.  
 
 ### Part 2: Parallel Circuit (Breadboard)  
+
+<img alt="ParallelCircuitSchematicLab3DC" src="https://github.com/user-attachments/assets/126b514a-7bda-41f1-b235-94d53e6a3831" />
+
+*Figure 5. Parallel Circuit Schematic Given in Lab 3 Manual*
+
+<img alt="BreadboardWParallelCircuit" src="https://github.com/user-attachments/assets/466d47ff-1fae-448e-b8f2-5dbfaa3baa85" />
+
+*Figure 6. Constructed Parallel Circuit on Breadboard*
 
 By following the schematic given in the lab manual (Figure 5), we used 5 resistors (R1 = 4.7 kΩ, R2 = 6.8 kΩ, R3 = 15 kΩ, R4 = 220 kΩ, R5=RL = 2.2 kΩ) to create a parallel circuit on the prototyping breadboard (Figure 6). The DCPS was set to 12V DC and confirmed to be within 0.1V of the target value.  
 
