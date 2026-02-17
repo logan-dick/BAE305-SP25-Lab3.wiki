@@ -40,9 +40,24 @@ R5 was removed to expose the load terminals. The DMM was placed across the open 
 <img alt="Table1" src="https://github.com/user-attachments/assets/822bb2d7-e5f6-48f5-b18a-9eb35fed65c3" />
 
 *Table 1. Verification of Resistor Values using a DMM*
+The equivalent resistance of the series circuit was expected to be 8.3 kOhms and ended up being measured at 8.41 kOhms. 
 
+<img alt="Table2" src="https://github.com/user-attachments/assets/38a999b8-14b6-4288-a2a3-3bc05c0749d8" />
 
-  
+*Table 2. Voltage Drop Measured Across Each Resistor in the Series Circuit Using a DMM*
+The equivalent current measured for the circuit was 1.22 mA.
+
+<img alt="Table3" src="https://github.com/user-attachments/assets/d84a18ca-0793-409d-b3d0-3fb4f2cd6d1f" />
+
+*Table 3. Current Measured Through all Resistors in the Circuit*
+
+<img alt="Table4" src="https://github.com/user-attachments/assets/8d3f4d96-9079-4f7f-8cb2-f727069fe969" />
+
+*Table 4. Measured and Calculated Voltage Drops for all Resistors in the Circuit*
+
+<img alt="Table5" src="https://github.com/user-attachments/assets/b06ffeac-d863-4828-913c-26d64c87cf7e" />
+
+*Table 5. Measured and Calculated Thevenin Voltage, Norton Current, and Equivalent Resistance*
 
 ---
 
