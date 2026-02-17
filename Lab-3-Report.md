@@ -17,10 +17,9 @@ The goal of the lab is to familiarize ourselves with soldering and the basic pri
 **Test Equipment:** DC Power Supply (DCPS), Digital Multimeter (DMM), soldering station, solder protoboard, breadboard, and resistors with the following values: 1kΩ, 2.2 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ  
 
 
-<img alt="Soldering Station" src="![SolderingSetup](https://github.com/user-attachments/assets/ed52a58c-b4a8-4ff2-b444-c749094f9134)" />
+<img alt="SolderingStation" src="https://github.com/user-attachments/assets/45239204-cd42-4106-b1e3-a334d971d791" />
 
 *Figure 1. Soldering Station*
-
 
 
 ### Part 1: Series Circuit (Soldered)  
