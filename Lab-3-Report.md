@@ -37,6 +37,10 @@ R5 was removed to expose the load terminals. The DMM was placed across the open 
 ## Results  
 
 
+<img width="798" height="383" alt="Table1" src="https://github.com/user-attachments/assets/822bb2d7-e5f6-48f5-b18a-9eb35fed65c3" />
+
+*Table 1. Verification of Resistor Values using a DMM*
+
 
   
 
